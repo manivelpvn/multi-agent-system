@@ -1,0 +1,27 @@
+type: edu
+files:
+  - name: personal_assistant/step3.py
+    visible: true
+    learner_created: false
+  - name: test/__init__.py
+    learner_created: false
+  - name: test/tests.py
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+  - name: tasks.json
+    visible: true
+    learner_created: true
+  - name: memory_storages/step1.py
+    visible: true
+    learner_created: true
+  - name: memory_types/step2.py
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/554/stages/3176/implement#comment
+status: Solved
+feedback:
+  message: Well done! You've finished the project. Select a new project on <a href="https://hyperskill.org/projects">Hyperskill</a>
+    to continue learning.
+  time: "Sat, 25 Apr 2026 18:02:43 UTC"
+record: -1

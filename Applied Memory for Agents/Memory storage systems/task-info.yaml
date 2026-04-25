@@ -1,0 +1,20 @@
+type: edu
+files:
+  - name: memory_storages/step2.py
+    visible: true
+    learner_created: false
+  - name: test/__init__.py
+    learner_created: false
+  - name: test/tests.py
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+  - name: memory.json
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/554/stages/3175/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 23 Apr 2026 02:43:16 UTC"
+record: -1
